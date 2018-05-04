@@ -11,7 +11,7 @@ You'll need to implement the `save()` function and replace the `Model` used in t
 **Example:**  
 You are working on tags for articles. In order to do that, you create a `Tag` model and a `TagRepository`. Your repository's constructor should look like that:
 
-```
+```php
 <?php
 /**
  * Create a new repository instance.
@@ -28,7 +28,7 @@ public function __construct(Tag $model)
 
 *Note: don't forget the `use` clause for your `Model`.*
 
-```
+```php
 <?php
 use App\Tag;
 ```
@@ -41,7 +41,7 @@ The `save()` method is meant to enable for implementing a Model-specific saving.
 
 Let's take our `Tag` example again. A tag will have a name and a description. Your `save()` should then look like this: 
 
-```
+```php
 <?php
 /**
  * Resource relative behavior for saving a record.
@@ -64,7 +64,7 @@ protected function save(Model $model, Array $inputs)
 
 *Note: because of how are handled checkboxes in POST requests (they are not set if unchecked), you need to handle them differently. Simply check if they are set or not.  
 
-```
+```php
 <?php
 $model->someBoolean = isset($inputs['someBoolean']);
 ```
@@ -77,7 +77,7 @@ For some resources, you need to keep them stored in the database on deletion ins
 
 **Example:**
 
-```
+```php
 <?php
 protected $softDeleted = true;
 ```
