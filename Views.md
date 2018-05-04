@@ -30,7 +30,7 @@ Views are structured in the following way:
 **Description:** A header for any page with a title and and smaller description text.  
 **Usage:**  
 
-```
+```html
 @section('page_title')
 	@component('components.header')
 	  @slot('title')Page title @endslot
@@ -45,7 +45,7 @@ Views are structured in the following way:
 **Description:** A view for Ajax managed resource page. See the [related page]() for more information.  
 **Usage:**  
 
-```
+```html
 @component('components.ajax_managed_page', [
   'routeStore' => 'resource.store',
   'routeUpdate' => 'resource.update',
