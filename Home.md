@@ -6,7 +6,7 @@ Welcome to the Work'n Share Web App wiki!
 
 * [Installation](https://github.com/WorknShare/WebApp/wiki/Installation)
 * [Introduction](https://github.com/WorknShare/WebApp/wiki/Introduction)
-* [Views]()
+* [Views](https://github.com/WorknShare/WebApp/wiki/Views)
 * [Repositories]()
 * [Middlewares]()
 * [Macros]()
