@@ -1,5 +1,3 @@
-# Repositories #
-
 The project is using the Repository Pattern. You can learn more about it [here](https://bosnadev.com/2015/03/07/using-repository-pattern-in-laravel-5/). Our implementation is different from the one in this article but the concept is the same. Instead of using interfaces, we are using a super-class `ResourceRepository` located in `app/Http/Repositories` alongside the other repositories.  
 **Every repository must extend `ResourceRepository`.**  
   
