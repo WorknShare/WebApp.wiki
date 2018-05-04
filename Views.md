@@ -40,7 +40,7 @@ Views are structured in the following way:
 -----------------------
 
 **Name:** `components.ajax_managed_page`    
-**Description:** A view for Ajax managed resource page. See the [related page]() for more information.  
+**Description:** A view for Ajax managed resource page. See the [related page](https://github.com/WorknShare/WebApp/wiki/Ajax-managed-resources) for more information.  
 **Usage:**  
 
 ```html
