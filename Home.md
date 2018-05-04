@@ -11,4 +11,4 @@ Welcome to the Work'n Share Web App wiki!
 * [Middlewares](https://github.com/WorknShare/WebApp/wiki/Middlewares)
 * [Macros](https://github.com/WorknShare/WebApp/wiki/Macros)
 * [Javascript](https://github.com/WorknShare/WebApp/wiki/Javascript)
-* [Ajax managed resources]()
+* [Ajax managed resources](https://github.com/WorknShare/WebApp/wiki/Ajax-managed-resources)
