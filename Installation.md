@@ -18,7 +18,7 @@ Pull the latest changes: `git pull origin develop`
 Now let's run and provision the virtual machine. Run `vagrant up` and wait for completion, watching for possible errors.  
 Once the job is finished, check if you can connect to the Virtual Machine via SSH using `vagrant ssh`. If everything went good, you should have a shell of your VM.  
 
-The provision should have installed and configured everything you need to start working. You can access your web server from your host machine via `http://127.0.0.1:4567`.
+The provision should have installed and configured everything you need to start working. You can access your web server from your host machine via `http://127.0.0.1:4567`. If you want to install manually, change the `boostrap.sh` script to suit your needs and run it.
 
 ## Useful information ##
 
