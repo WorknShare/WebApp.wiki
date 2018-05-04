@@ -1,5 +1,3 @@
-# Views #
-
 Views are located in `resources/views`.
 
 Views are structured in the following way:  
