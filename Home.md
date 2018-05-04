@@ -9,6 +9,6 @@ Welcome to the Work'n Share Web App wiki!
 * [Views](https://github.com/WorknShare/WebApp/wiki/Views)
 * [Repositories](https://github.com/WorknShare/WebApp/wiki/Repositories)
 * [Middlewares](https://github.com/WorknShare/WebApp/wiki/Middlewares)
-* [Macros]()
+* [Macros](https://github.com/WorknShare/WebApp/wiki/Macros)
 * [Javascript]()
 * [Ajax managed resources]()
