@@ -31,7 +31,6 @@ Views are structured in the following way:
 **Usage:**  
 
 ```
-#!html
 @section('page_title')
 	@component('components.header')
 	  @slot('title')Page title @endslot
@@ -47,7 +46,6 @@ Views are structured in the following way:
 **Usage:**  
 
 ```
-#!html
 @component('components.ajax_managed_page', [
   'routeStore' => 'resource.store',
   'routeUpdate' => 'resource.update',
